@@ -2,7 +2,7 @@
 * Kreveta -          [kreveta.net/couple-quest](http://kreveta.net/couple-quest/)
 * Libre Game Wiki -  [libregamewiki.org/Couple-quest](https://libregamewiki.org/Couple-quest)
 * alternativeTo -    [alternativeto.net/software/couple-quest](http://alternativeto.net/software/couple-quest/)
-* PCGamingWIki -     [pcgamingwiki.com/wiki/Couple-quest](http://pcgamingwiki.com/wiki/Couple-quest/)
+* PCGamingWIki -     [pcgamingwiki.com/wiki/Couple-quest](http://pcgamingwiki.com/wiki/Couple-quest)
 * Repology -         [repology.org/metapackage/couple-quest](https://repology.org/metapackage/couple-quest/information/)
 * itch.io -          [itch.io/couple-quest](https://clonewayx.itch.io/couple-quest/)
 * gaming.wikia.com - [gaming.wikia.com/wiki/Couple-quest](http://gaming.wikia.com/wiki/Couple-quest/)
