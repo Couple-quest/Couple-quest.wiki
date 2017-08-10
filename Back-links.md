@@ -8,3 +8,4 @@
 * gaming.wikia.com - [gaming.wikia.com/wiki/Couple-quest](http://gaming.wikia.com/wiki/Couple-quest/)
 * indieDB -          [indiedb.com/games/couple-quest](http://www.indiedb.com/games/couple-quest/)
 * Open HUB -         [openhub.net/p/Couple-quest](https://www.openhub.net/p/Couple-quest/)
+* FSF Directory -    [directory.fsf.org/wiki/Couple_quest](https://directory.fsf.org/wiki/Couple_quest) 
