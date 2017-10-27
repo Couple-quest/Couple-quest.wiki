@@ -8,4 +8,6 @@
 * gaming.wikia.com - [gaming.wikia.com/wiki/Couple-quest](http://gaming.wikia.com/wiki/Couple-quest)
 * indieDB -          [indiedb.com/games/couple-quest](http://www.indiedb.com/games/couple-quest/)
 * Open HUB -         [openhub.net/p/Couple-quest](https://www.openhub.net/p/Couple-quest/)
-* FSF Directory -    [directory.fsf.org/wiki/Couple_quest](https://directory.fsf.org/wiki/Couple_quest) 
+* FSF Directory -    [directory.fsf.org/wiki/Couple_quest](https://directory.fsf.org/wiki/Couple_quest)
+* Godot Q&A -        [godotengine.org/qa/12056](https://godotengine.org/qa/12056/couple-quest-test-project)
+* Godot Dev-forum -  [godotdevelopers.org/forum/18228](https://godotdevelopers.org/forum/discussion/18228/couple-quest-simple-board-like-game-for-)
