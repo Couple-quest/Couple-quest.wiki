@@ -11,3 +11,4 @@
 * FSF Directory -    [directory.fsf.org/wiki/Couple_quest](https://directory.fsf.org/wiki/Couple_quest)
 * Godot Q&A -        [godotengine.org/qa/12056](https://godotengine.org/qa/12056/couple-quest-test-project)
 * Godot Dev-forum -  [godotdevelopers.org/forum/18228](https://godotdevelopers.org/forum/discussion/18228/couple-quest-simple-board-like-game-for-)
+* Linux gamecast -   [linuxgamecast.com/weekly-273-im-night-partner/](https://linuxgamecast.com/2017/11/linuxgamecast-weekly-273-im-night-partner/)
